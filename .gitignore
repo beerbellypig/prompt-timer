@@ -1,0 +1,4 @@
+*.dmg
+*.pkg
+*.zip
+.DS_Store
